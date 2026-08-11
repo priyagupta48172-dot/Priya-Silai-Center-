@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Priya Silai Center - Mau Aima ki No.1 Tailoring</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+html { scroll-behavior: smooth; }
+body { background: #fff; color: #333; }
+
+/* Navbar */
+.navbar { background: white; padding: 15px 20px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 10px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 100; }
+.logo { font-size: 22px; font-weight: 700; color: #ec407a; }
+.nav-links a { margin-left: 20px; text-decoration: none; color: #333; font-weight: 600; }
+.nav-links a:hover { color: #ec407a; }
+
+/* Hero Section */
+.hero { background: linear-gradient(135deg, #ec407a, #ab47bc); color: white; padding: 80px 20px; text-align: center; }
+.hero h1 { font-size: 40px; margin-bottom: 10px; }
+.hero p { font-size: 18px; margin-bottom: 20px; }
+.btn { background: #ff6f00; color: white; padding: 14px 30px; border-radius: 30px; text-decoration: none; font-weight: bold; display: inline-block; margin: 5px; transition: 0.3s; }
+.btn:hover { transform: scale(1.05); background: #e65100; }
+.btn-outline { background: #25D366; }
+
+/* Sections */
+section { padding: 60px 20px; max-width: 1100px; margin: auto; }
+h2 { text-align: center; color: #ab47bc; margin-bottom: 40px; font-size: 32px; }
+
+/* Services */
+.services { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 25px; }
+.card { background: white; padding: 30px 20px; border-radius: 20px; box-shadow: 0 5px 20px rgba(0,0,0,0.1); text-align: center; transition: 0.3s; }
+.card:hover { transform: translateY(-10px); }
+.card-icon { font-size: 40px; margin-bottom: 15px; }
+
+/* Gallery */
+.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+.gallery img { width: 100%; border-radius: 15px; height: 250px; object-fit: cover; transition: 0.3s; }
+.gallery img:hover { transform: scale(1.05); }
+
+/* Contact */
+.contact { background: #fce4ec; border-radius: 25px; padding: 40px; }
+.contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+.info-box h3 { color: #ec407a; margin-bottom: 10px; }
+
+/* Footer */
+footer { background: #ab47bc; color: white; text-align: center; padding: 25px; }
+.float-btn { position: fixed; bottom: 20px; right: 20px; background: #25D366; color: white; padding: 15px 20px; border-radius: 50px; text-decoration: none; font-weight: bold; box-shadow: 0 4px 15px rgba(0,0,0,0.3); z-index: 99; }
+
+@media(max-width: 768px) {
+  .hero h1 { font-size: 28px; }
+  .nav-links { display: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <div class="logo">✂️ Priya Silai Center</div>
+  <div class="nav-links">
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero" id="home">
+  <h1>Priya Silai Center</h1>
+  <p>Fashion ki duniya, Perfect Fitting ki Guarantee</p>
+  <a href="tel:+919235363805" class="btn">📞 Call: 9235363805</a>
+  <a href="https://wa.me/917392809695?text=Namaste, mujhe kapda silwana hai" class="btn btn-outline">💬 WhatsApp: 7392809695</a>
+</section>
+
+<!-- Services -->
+<section id="services">
+  <h2>Hamari Services</h2>
+  <div class="services">
+    <div class="card">
+      <div class="card-icon">👗</div>
+      <h3>Ladies Tailoring</h3>
+      <p>Suit, Saree Blouse, Lehenga, Kurti, Gown. Latest fashion design me silai</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">👔</div>
+      <h3>Gents Tailoring</h3>
+      <p>Shirt, Pant, Kurta-Pajama, Sherwani. Office wear aur Shaadi special</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">💍</div>
+      <h3>Bridal Special</h3>
+      <p>Heavy work, Designer Lehenga, Bridal Blouse. Shaadi ke liye perfect joda</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">✂️</div>
+      <h3>Alteration & Repair</h3>
+      <p>Kisi bhi kapde ko tight, loose karna ya design change karwana</p>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery -->
+<section id="gallery">
+  <h2>Hamara Kaam</h2>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=600" alt="ladies dress">
+    <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=600" alt="tailor work">
+    <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=600" alt="fashion">
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <h2>Sampark Karein</h2>
+  <div class="contact">
+    <div class="contact-grid">
+      <div class="info-box">
+        <h3>📍 Address</h3>
+        <p>Priya Silai Center<br>Main Market, Holagarh, Soraon<br>Prayagraj, UP - 212507</p>
+      </div>
+      <div class="info-box">
+        <h3>📞 Call</h3>
+        <p><a href="tel:+919235363805" style="color:#ec407a; text-decoration:none; font-weight:600;">9235363805</a></p>
+        <h3 style="margin-top:15px;">💬 WhatsApp</h3>
+        <p><a href="https://wa.me/917392809695" style="color:#25D366; text-decoration:none; font-weight:600;">7392809695</a></p>
+        <h3 style="margin-top:15px;">⏰ Timing</h3>
+        <p>Subah 9:00 - Raat 8:00<br>7 Din Open</p>
+      </div>
+    </div>
+    <div style="text-align:center; margin-top:30px;">
+      <a href="https://wa.me/917392809695?text=Namaste, mujhe kapda silwana hai" class="btn btn-outline">💬 WhatsApp pe Order De</a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>© 2026 Priya Silai Center | Pyaar aur Mehnat se banaya gaya ❤️</p>
+</footer>
+
+<!-- Floating WhatsApp Button -->
+<a href="https://wa.me/917392809695?text=Namaste" class="float-btn">💬 Chat</a>
+
+</body>
+</html>
